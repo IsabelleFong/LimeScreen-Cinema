@@ -1,0 +1,7 @@
+name = "r2-image-service"
+main = "index.ts"
+compatibility_date = "2025-07-01"
+
+[[r2_buckets]]
+binding = "MY_BUCKET"
+bucket_name = "cinema-posters"

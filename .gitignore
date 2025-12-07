@@ -1,0 +1,59 @@
+# ==================================
+# Global / OS files
+# ==================================
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ==================================
+# Java / Backend (Spring Boot / Maven)
+# ==================================
+# Maven target folder
+/backend/target/
+
+# Maven wrapper JAR
+/backend/.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+/backend/*.iml
+/.idea/
+/*.iml
+
+# Maven local settings (credentials)
+/backend/settings.xml
+/backend/.settings/
+
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot properties (local secrets)
+/backend/src/main/resources/application-local.properties
+/backend/src/main/resources/application-secrets.properties
+
+# ==================================
+# Frontend (Vite / Node)
+# ==================================
+# Node modules & build
+/frontend/node_modules/
+/frontend/dist/
+
+# Environment files
+/frontend/.env.local
+/frontend/.env.*.local
+
+# Lock files
+/frontend/*.lock
+
+# Worker state
+/frontend/worker/.wrangler/state/
+
+# ==================================
+# IDE / Editor
+# ==================================
+# VSCode
+**/.vscode/
