@@ -6,11 +6,11 @@ This repository contains a Java Spring Boot backend using MyBatis with a MySQL d
 
 ### Customer view demo:
 
-![Customer demo](gif/customer.gif)
+![Customer demo](/gif/customer.gif)
 
 ### Admin view demo:
 
-![Admin demo](gif/admin.gif)
+![Admin demo](/gif/admin.gif)
 
 ## Repository layout
 
